@@ -1,4 +1,3 @@
-
 import pytest
 import time
 from datetime import datetime, timedelta
@@ -110,7 +109,7 @@ class Test_QRM_Filter_toggle(BaseTest):
 
         qr_m_page.Click_apply_btn()
         self.logger.info("Clicked Apply button")
-        time.sleep(5)
+        time.sleep(7)
         try:
             qr_m_page.Click_actions_icon()
             self.logger.info("Clicked Actions icon")
